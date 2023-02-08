@@ -2,6 +2,8 @@
 
 _to build an organic upgradeable project_
 
+Hi, this is Oscar and I'm presenting the final project for Ethereum bootcamp.
+
 ## The problem
 
 I presented this project called **VC Unicorn Grow Club**. But the project turns too big! It has different modules and complex logic.
@@ -39,7 +41,7 @@ This makes it easy to reuse existing libraries and faceted contracts and it's al
 
 This implementation is relatively new, so It's not battle-tested. Still, there are some products out there that have very good audits.
 
-Websites like **Etherscan** or even **Dune Analytics** don't support diamond contracts natively yet. There is **Louper** that provides an interface for accessing and viewing all diamond functions. there are extensions you can add to your contracts to make them accessible on Etherscan, also, plugins to use with hardhat and other useful tools to manage facet upgrades, etc
+Websites like **Etherscan** or even **Dune Analytics** don't support diamond contracts natively yet. There is **Louper** that provides an interface for accessing and viewing all diamond functions. there are extensions you can add to your contracts to make them accessible on **Etherscan**, also, plugins to use with hardhat and other useful tools to manage facet upgrades, etc
 
 There is no easy way of viewing events and inner transactions, but some tools are in the way.
 
@@ -236,7 +238,7 @@ TBD
 
 ## Arquitecture
 
-![Architecture](../resources/Architecture.png)
+![Architecture](resources/Architecture.png)
 
 All the facets with all the project functionality are accessed from one proxy contract. Everything stored in the same proxy storage permits us to upgrade or replace any facet and have it all together in one place
 
