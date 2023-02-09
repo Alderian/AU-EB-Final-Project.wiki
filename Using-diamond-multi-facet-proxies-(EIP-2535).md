@@ -53,7 +53,7 @@ Let's dive into some examples to better understand how diamonds work.
 
 We start by showing how storage and function selector works with a very simple example using remix
 
-First, open [Remix](https://remix.ethereum.org/) and create a new blank workspace and create a new solidity file `vcDiamon.sol` with the following code:
+First, open [Remix](https://remix.ethereum.org/) and create a new blank workspace and create a new solidity file `VCDiamon.sol` with the following code:
 
 ```solidity
 // VCDiamond.sol
