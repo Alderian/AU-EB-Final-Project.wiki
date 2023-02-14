@@ -2,8 +2,6 @@
 
 _to build an organic upgradeable project_
 
-Hi, this is Oscar and I'm presenting the final project for Ethereum bootcamp.
-
 ## The problem
 
 I presented this project called **VC Unicorn Grow Club**. But the project turns too big! It has different modules and complex logic.
@@ -231,6 +229,8 @@ You can see the deployed write and the read contracts here:
 - MessageWriteFacet --> [0xB2E233452c59e0F8EeC84D73dEb1f93f0d7A1065](https://goerli.etherscan.io/address/0xB2E233452c59e0F8EeC84D73dEb1f93f0d7A1065)
 
 You can test the same way as before, you will see that you will have 2 facets configured, each with one function call
+
+Here is the Louper url or `VCDiamond` contract: https://louper.dev/diamond/0x05aA6Fe2DACbF4d8D4fa9EA4935aa73aD6e313F2?network=goerli
 
 ### Using hardhat with some plugins
 
